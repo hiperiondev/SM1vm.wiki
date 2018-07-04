@@ -57,14 +57,14 @@
 	GRS = 0x13  : r stack depth
 	SSP = 0x14  : set stack depth
 	SRP = 0x15  : set r stack depth
-	GST = 0x16  : get status & t
-	SST = 0x17  : set status or t
-	SND = 0x18  : send t and n
+	REG = 0x16  : get register t (status == 0xff)
+        SRG = 0x17  : set n on register t (status == 0xff)
+        SND = 0x18  : send t and n
 	RCV = 0x19  : receive t
 	UMD = 0x1a  : u/mod
 	MOD = 0x1b  : /mod
-	REG = 0x1c  : get register t
-	SRG = 0x1d  : set n on register t
-	NP2 = 0x1e  : not defined
+	NP0 = 0x1c  : not defined
+        NP1 = 0x1d  : not defined
+        NP2 = 0x1e  : not defined
 	BYE = 0x1f  : return
 ```
