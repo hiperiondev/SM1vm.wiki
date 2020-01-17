@@ -65,6 +65,6 @@
 	MOD = 0x1b  : /mod
 	NXT = 0x1c  : compare top and 2nd element of return stack. If not equals increment 2nd else drop top and 2nd
         GPC = 0x1d  : PC to t
-        NP2 = 0x1e  : not defined
+        EXF = 0x1e  : execute external function
 	BYE = 0x1f  : return
 ```
