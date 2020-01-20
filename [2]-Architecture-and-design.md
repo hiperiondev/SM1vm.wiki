@@ -59,12 +59,12 @@
 	SRP = 0x15  : set r stack depth
 	REG = 0x16  : get register t (status == 0xff)
         SRG = 0x17  : set n on register t (status == 0xff)
-        SND = 0x18  : send t and n
-	RCV = 0x19  : receive t
-	UMD = 0x1a  : u/mod
-	MOD = 0x1b  : /mod
-	NXT = 0x1c  : compare top and 2nd element of return stack. If not equals increment 2nd else drop top and 2nd
-        GPC = 0x1d  : PC to t
-        EXF = 0x1e  : execute external function
+        UMD = 0x18  : u/mod
+        MOD = 0x19  : /mod
+        NXT = 0x1a  : compare top and 2nd element of return stack. If not eq increment 2nd else drop top and 2nd
+        GPC = 0x1b  : PC to t
+        EXF = 0x1c  : execute external function
+        NP0 = 0x1d  : not operation
+        NP1 = 0x1e  : not operation
 	BYE = 0x1f  : return
 ```
